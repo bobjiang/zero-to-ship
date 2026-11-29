@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "OpenAI has filed a countersuit against Apple, alleging that the tech giant engages in illegal practices to pressure its suppliers.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic has publicly refuted claims that its Claude AI models are intentionally designed to undermine user tasks.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "summary": "Google has launched a new feature for the Gemini API, enabling developers to integrate advanced tool retrieval capabilities into their AI applications.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "score": 8,
+      "category": "product"
+    },
+    {
+      "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
+      "summary": "A new research paper introduces ShowNow, a technique for fine-grained speculative streaming that enhances the responsiveness of AI world models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.34693",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Letting Models Manage Their Own Context: Where We Stand",
+      "summary": "This paper explores the current state and future directions of AI models managing their own context, a critical area for advanced LLM capabilities.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.34147",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
+      "summary": "The CEO of Sakana AI clarifies that their domestically developed AI models serve broader purposes beyond just Japan's national security interests.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "summary": "Google's Gemini AI assistant app has expanded its accessibility to now support Android devices with lower memory specifications.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+      "score": 7,
+      "category": "product"
+    },
+    {
+      "title": "What If Every AI Model Was a Pokémon? I Built It.",
+      "summary": "A developer shares a creative project that reimagines and visualizes various AI models as Pokémon, demonstrating a unique application of AI concepts.",
+      "source": "Dev.to",
+      "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
+      "score": 7,
+      "category": "product"
+    },
+    {
+      "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
+      "summary": "This article delves into the complexities of formal verification in software, using a Pac-Man analogy to highlight how seemingly simple logic can lead to unexpected errors.",
+      "source": "Dev.to",
+      "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Playfulness as Feedback for Agentic Game Development",
+      "summary": "Researchers explore the use of \"playfulness\" as a novel feedback mechanism to guide and improve the development of AI agents in game environments.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.33457",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "WorldBridge: Bridging Scattered Views for Coherent 3D World Generation",
+      "summary": "A new research paper introduces WorldBridge, a method for generating coherent 3D worlds by effectively integrating scattered visual information.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.34079",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
+      "summary": "This paper presents a new approach to policy learning that enables AI agents to perform robot manipulation tasks with improved awareness of physical boundaries.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.32238",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "I gave Claude Code a poisoned setup guide. What stopped it, and what would not have",
+      "summary": "An experiment details how Claude Code reacted to a deliberately flawed setup guide, analyzing its safety mechanisms and potential vulnerabilities.",
+      "source": "Dev.to",
+      "url": "https://dev.to/kozerkarol/i-gave-claude-code-a-poisoned-setup-guide-what-stopped-it-and-what-would-not-have-pea",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Your Agent Said “Done.” The Contract Wasn’t Searchable Yet.",
+      "summary": "This article highlights a common pitfall in AI agent deployment where an agent reports task completion, but critical downstream processes, like data indexing, are not yet finished.",
+      "source": "Dev.to",
+      "url": "https://dev.to/deavgprime/your-agent-said-done-the-contract-wasnt-searchable-yet-h2e",
+      "score": 6,
+      "category": "industry"
+    },
+    {
+      "title": "Building An AI Chat Interface In Public: Live Travel & Maps, a 3D Chemistry Lab, Async Media, and How We Cut Startup Payloads by 99%",
+      "summary": "A public development log details the creation of an AI chat interface, showcasing features like live travel maps and 3D chemistry labs, alongside significant payload optimization.",
+      "source": "Dev.to",
+      "url": "https://dev.to/arpa/building-an-ai-chat-interface-in-public-live-travel-maps-a-3d-chemistry-lab-async-media-and-25gf",
+      "score": 6,
+      "category": "product"
+    }
+  ]
+}
