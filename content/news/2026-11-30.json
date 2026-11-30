@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "title": "Google Search Gets Major Upgrade with Gemini 4 Hydrogen",
+      "summary": "Google announces a significant update to its Search product, integrating the advanced Gemini 4 Hydrogen model to deliver more intelligent and comprehensive results.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+      "score": 10,
+      "category": "product"
+    },
+    {
+      "title": "Gemini Decisions API: Fast, Calibrated Multimodal Decisions",
+      "summary": "Google introduces the Gemini Decisions API, enabling developers to build applications that require fast, calibrated multimodal decision-making capabilities.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+      "score": 9,
+      "category": "product"
+    },
+    {
+      "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+      "summary": "New research outlines practical methods for training and deploying advanced world-action models, bridging the gap between theoretical AI and real-world applications.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.35081",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "summary": "Researchers present BaseRSI, a novel approach enabling vision-language models to recursively improve themselves without additional training, using an internal harness mechanism.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.24578",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Walter Isaacson on Curiosity and Creativity in the AI Age",
+      "summary": "Renowned biographer Walter Isaacson shares his insights on the evolving roles of human curiosity and creativity in an era increasingly shaped by artificial intelligence.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+      "summary": "A new benchmark, LongWM-Bench, is introduced to evaluate AI agents' ability to operate and navigate consistently within persistent virtual worlds over extended periods.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.36088",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "From Smart Contact Lenses to Smart Bandages: Tech Gets Closer to the Human Body",
+      "summary": "Technological advancements are bringing AI-powered devices, such as smart contact lenses and bandages, into closer contact with the human body, promising new applications in health and interaction.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "summary": "LightDecision-1 is introduced as an open-vocabulary probabilistic multimodal decision model, capable of making informed choices based on diverse input types.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.37375",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "summary": "Researchers propose Trident, a novel three-LLM architecture designed to enhance the security of dynamic agentic AI systems by providing robust defense mechanisms.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.35150",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+      "summary": "Maco-RL presents a method for scaling AI agent capabilities by utilizing mixed-task reinforcement learning, allowing agents to learn and perform a wider range of tasks efficiently.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.34703",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
+      "summary": "A developer shares practical insights on effectively defining and enforcing rules for AI agents, emphasizing the utility of a violation log for refining agent behavior.",
+      "source": "Dev.to",
+      "url": "https://dev.to/debashish_ghosal/rules-my-agent-actually-follows-and-how-a-violation-log-taught-me-to-write-them-21p7",
+      "score": 6,
+      "category": "open-source"
+    },
+    {
+      "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+      "summary": "SuperNav-1.5 introduces structured spatial memory to significantly improve the navigation capabilities of agentic AI systems in complex environments.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.29912",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+      "summary": "LEAP proposes using the Lean theorem prover to formally verify robot control policies, enhancing the reliability and safety of autonomous robotic systems.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.36564",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "summary": "This paper explores the creation of social world models that can generate emergent narratives and playable cinematic experiences, pushing the boundaries of AI in interactive storytelling.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.35062",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "Rocket, an Indian Rival to Lovable and Replit, is Shutting Down",
+      "summary": "Rocket, an Indian startup that aimed to compete with coding platforms like Lovable and Replit, has announced its closure, highlighting challenges in the competitive developer tool market.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "score": 5,
+      "category": "industry"
+    }
+  ]
+}
