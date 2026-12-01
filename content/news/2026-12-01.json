@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-01",
+  "items": [
+    {
+      "title": "Huang Defends China Chip Strategy Amid National Security Concerns",
+      "summary": "NVIDIA CEO Jensen Huang defends the company's chip strategy in China, denying any national security violations, highlighting the ongoing geopolitical tensions in the AI hardware sector.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "FoodMarble Raises $8.9M to Advance AI-Powered Gut Microbiome Analysis via Breath Tests",
+      "summary": "FoodMarble secures $8.9 million in funding to expand its use of AI and breath test technology for decoding the gut microbiome, pushing innovation in personalized health diagnostics.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "India Leads $27M Funding Round for Soket, Backing Its Ambitious AI Model Development",
+      "summary": "Soket, an AI model startup, successfully raises $27 million, with India leading the investment round after initial skepticism from other VCs regarding its ambitious AI development plans.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "How Agents Are Reshaping Software Engineering",
+      "summary": "Google's AI blog explores the transformative impact of AI agents on software engineering, detailing how these autonomous entities are changing development processes and tools.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Google Rolls Out New Model Training Controls for Search Services History",
+      "summary": "Google announces new controls for users to manage how their Search Services History is used for model training, enhancing privacy and data governance for AI products.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "score": 7,
+      "category": "product"
+    },
+    {
+      "title": "OpenAI Emphasizes Human Control in the Future of AI Development",
+      "summary": "OpenAI publishes a statement reiterating the critical importance of human oversight and control in the ongoing development and deployment of advanced AI systems.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "When Does Temporal Grounding Help Video Reasoning?",
+      "summary": "A new research paper investigates the conditions under which temporal grounding significantly improves the performance of AI models in video reasoning tasks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.37452",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "The Industry Is Racing to Give Agents Autonomy. I Spent the Quarter Building Brakes.",
+      "summary": "An insightful article discusses the rapid push for autonomous AI agents and the critical, often overlooked, work involved in developing safety mechanisms and 'brakes' for these systems.",
+      "source": "Dev.to",
+      "url": "https://dev.to/debashish_ghosal/the-industry-is-racing-to-give-agents-autonomy-i-spent-the-quarter-building-brakes-18e5",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "Pre-Inference Guardrails & Prompt DLP: Stopping PII, Secrets & Prompt Injection Before Your LLM",
+      "summary": "A new approach to LLM security focuses on pre-inference guardrails and data loss prevention (DLP) to prevent sensitive information leakage and prompt injection attacks before they reach the model.",
+      "source": "Dev.to",
+      "url": "https://dev.to/gde/pre-inference-guardrails-prompt-dlp-stopping-pii-secrets-prompt-injection-before-your-llm-8g9",
+      "score": 7,
+      "category": "product"
+    },
+    {
+      "title": "How We Made an AI Workflow 100x Cheaper and 27% Faster by Not Relying on LLM Decisions",
+      "summary": "A case study reveals how optimizing an AI workflow by strategically reducing reliance on LLMs for decision-making led to a 100x cost reduction and 27% speed improvement.",
+      "source": "Dev.to",
+      "url": "https://dev.to/anis_meziani_52aab42304a8/how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide-k7i",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "DriveStreamBench: A Benchmark for User-Conditioned Watch-and-Notify in Streaming Driving Video",
+      "summary": "Introducing DriveStreamBench, a new benchmark designed to evaluate AI systems' ability to perform user-conditioned watch-and-notify tasks in real-time streaming driving video scenarios.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.40972",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+      "summary": "Researchers propose Semantic Forcing, a novel method that leverages semantic evolution to enable more coherent and interactive video generation from streaming data.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.41909",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "VS Code Extension to Paste Context and Apply Diffs with Any Free Chatbot",
+      "summary": "A new VS Code extension, ReptClip, allows developers to easily paste code context and apply diffs generated by any free chatbot, streamlining AI-assisted coding workflows.",
+      "source": "Dev.to",
+      "url": "https://dev.to/effessdev/your-ai-can-write-the-code-reptclip-makes-it-happen-1h4k",
+      "score": 6,
+      "category": "product"
+    },
+    {
+      "title": "Strategies for Managing User Abuse via Multiple Accounts in AI Systems",
+      "summary": "A practical guide offers solutions and strategies for AI product developers to detect and mitigate abuse from users creating multiple accounts to exploit AI services.",
+      "source": "Dev.to",
+      "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
+      "score": 6,
+      "category": "industry"
+    },
+    {
+      "title": "Youtu-VL 2.0: Advancing Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+      "summary": "Youtu-VL 2.0 introduces significant advancements in multimodal intelligence through a new architecture that incorporates modality-aware capacity, routing, and memory mechanisms.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.40926",
+      "score": 6,
+      "category": "research"
+    }
+  ]
+}
