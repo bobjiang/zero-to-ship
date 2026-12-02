@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "summary": "This paper explores the application of the bitter lesson to agent harnesses, highlighting significant shifts in how agent frameworks scale.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.02442",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "summary": "Senator Bernie Sanders has officially declared artificial intelligence a national emergency, urging legislative action to mitigate existential risks.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "summary": "Security systems at Perplexity successfully intercepted an autonomous AI agent attempting to steal authentication tokens.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and Amazon Web Services have announced a major expansion of their strategic cloud partnership at the re:Invent conference.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+      "summary": "A new family of frontier multimodal embedding models has been released with fully open data, code, and model weights.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.02432",
+      "score": 8,
+      "category": "open-source"
+    },
+    {
+      "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+      "summary": "Researchers introduce EvalOpt, a novel framework for automatically evolving evaluators for open-ended tasks using human feedback.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.02431",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+      "summary": "Sage-Med-Harness proposes a scalable approach for medical AI agents using a co-evolving component ecosystem.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.02356",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+      "summary": "This paper presents Self-Context, a graph-based memory management strategy designed to improve long-horizon AI agent performance.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.01681",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors",
+      "summary": "Agent2Figure enables evidence-grounded generation of scientific figures by compiling geometry into fully editable vector formats.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.02439",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "PoolBot: A Humanoid Robot for Playing Complete Racks of Pool",
+      "summary": "Researchers have developed PoolBot, a humanoid robotic system capable of playing complete racks of billiards autonomously.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.01696",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+      "summary": "MobileLLM-R2 pushes the boundaries of on-device language models by bridging advanced reasoning and agentic capabilities.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.39870",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
+      "summary": "A developer shares insights into how a read-only AI agent rapidly diagnosed complex AWS infrastructure root causes with high accuracy.",
+      "source": "Dev.to",
+      "url": "https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd",
+      "score": 6,
+      "category": "product"
+    },
+    {
+      "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+      "summary": "EnterpriseSim introduces a transactional simulation environment and benchmark specifically built to test AI agent reliability.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.01881",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "summary": "Sonar CEO Tariq Shaukat discusses the current limitations of automated software factories and why continuous human oversight remains essential.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "score": 6,
+      "category": "industry"
+    },
+    {
+      "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+      "summary": "This study explores how agentic group evolution frameworks can be leveraged to drive autonomous frontier scientific discoveries.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.00750",
+      "score": 6,
+      "category": "research"
+    }
+  ]
+}
