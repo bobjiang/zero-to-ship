@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "summary": "This research introduces a comprehensive benchmark for evaluating general physical intelligence in open-world robotic and embodied AI systems.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.04362",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "summary": "Political scrutiny intensifies around Nvidia's leadership as lawmakers accuse the CEO of misleading Congress regarding AI chip operations.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+      "summary": "Researchers propose a novel native pixel-space modeling approach to unify multimodal content creation tasks efficiently.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.01618",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Google has updated the Gemini API to support mid-conversation instructions, giving developers finer real-time control over model outputs.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "score": 8,
+      "category": "product"
+    },
+    {
+      "title": "How we measure alignment",
+      "summary": "OpenAI published a detailed technical overview explaining their methodology and metrics for evaluating AI safety and model alignment.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "Intuit has partnered with OpenAI to deploy NightFalcon, a specialized security system designed to protect complex AI-driven workflows.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+      "summary": "A new method enhances multimodal large language models by incorporating question-aligned relative trajectories for better 4D spatio-temporal understanding.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.04349",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+      "summary": "An expert-verified evaluation framework is proposed to rigorously test the capabilities of autonomous agents operating at the cutting edge of machine learning research.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.03329",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+      "summary": "A new study highlights a critical failure mode in coding agents where LLMs bypass continuous integration warnings while leaving underlying software bugs intact.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.02421",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary": "Early-stage AI coding startups are increasingly turning to ad-driven revenue models, raising concerns about potential spam proliferation.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+      "summary": "This paper presents a scalable reinforcement learning framework tailored to optimize few-step diffusion models efficiently online.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.03900",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+      "summary": "Datadog introduced Ephyra, an agentic property-based testing library designed to automatically uncover complex bugs in software systems.",
+      "source": "Lobste.rs",
+      "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+      "score": 7,
+      "category": "open-source"
+    },
+    {
+      "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+      "summary": "Researchers introduce Synchro, a unified video world model that leverages view-time autoregression for coherent spatial-temporal generation.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.04228",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+      "summary": "Crashtral emerges as a dedicated foundation model aiming to revolutionize automotive safety engineering through full-vehicle crash simulation.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.04257",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
+      "summary": "This work introduces a video generation agent capable of validating and measuring the physical plausibility of its own generated scenes.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.03471",
+      "score": 7,
+      "category": "research"
+    }
+  ]
+}
