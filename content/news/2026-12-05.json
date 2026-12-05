@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+      "summary": "A developer created a clever VS Code extension that routes coding requests through free chatbot tiers to bypass paid agent subscriptions.",
+      "source": "Dev.to",
+      "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+      "score": 9,
+      "category": "product"
+    },
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summary": "Nvidia's latest regulatory filing points internal blame toward management amidst an ongoing probe involving CEO Jensen Huang.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
+      "summary": "Industry reports indicate that OpenAI's annualized revenue has reached an impressive milestone of approximately $50 billion.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary": "TSMC is massively expanding its footprint in Arizona with a new $100 billion investment to meet insatiable global demand for AI chips.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "Agentic Geometric Perception",
+      "summary": "This research introduces an agentic framework designed to dramatically improve the geometric reasoning and spatial perception of AI models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.06322",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "summary": "Researchers propose a scalable distillation method for video diffusion models using distributional trajectory regression.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.05524",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "summary": "A novel post-training paradigm enhances embodied agents by grounding their physical actions in visual evidence and questioning.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.05163",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "OpenAI announces a strategic initiative to bring advanced AI tools directly to public servants across the state of California.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "summary": "This paper presents a runtime protection framework that emits safety signals rather than hard blocks for tool-using AI agents.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.06137",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "summary": "Lumine 2 debuts as an open-source generalist agent capable of navigating and beating full-length AAA video games.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.02332",
+      "score": 8,
+      "category": "open-source"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "A customer success story details how Sierra utilized Codex to compress three months of development work into just two days.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+      "summary": "A new technique accelerates video editing tasks by leveraging structural asymmetry between source and target frames.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.06310",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+      "summary": "Researchers demonstrate improvements in robotic physical intelligence by scaling up training environments in ABot-World-0.5.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.05986",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+      "summary": "SpecWAM achieves real-time world action model generation in a single GPU-hour using an innovative draft-and-correct decoding strategy.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.05210",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Probabilistic Transformers for Generative Models",
+      "summary": "This work explores integrating probabilistic foundations into Transformer architectures to improve generative modeling capabilities.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.05810",
+      "score": 7,
+      "category": "research"
+    }
+  ]
+}
