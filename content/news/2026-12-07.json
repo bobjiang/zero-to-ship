@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "summary": "MiniMax Sparse Attention 2 introduces hardware-efficient long-context modeling designed for frontier-scale language models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.07395",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "summary": "This paper introduces ORGWorld, a new benchmark designed to evaluate how AI agents perform as collaborative coworkers within realistic company environments.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.04464",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "summary": "CodeV presents a novel method for controlling and improving video generation by utilizing agentic coding frameworks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.07890",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Vibe-coding platform Anything has abruptly shut down its AI app builder just a year after securing a high valuation.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "summary": "Copanion introduces a structured approach to building trustworthy autonomous research agents for complex tasks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.04936",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+      "summary": "Researchers trained video world models capable of maintaining consistency over hours of gameplay in an RPG environment.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.07628",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "I Let an AI Agent Fix My Public Data Pipeline. It Quietly Dropped 38% of Rows",
+      "summary": "A cautionary developer case study on the silent data loss risks of allowing an autonomous AI agent to refactor production data pipelines.",
+      "source": "Dev.to",
+      "url": "https://dev.to/galadev/i-let-an-ai-agent-fix-my-public-data-pipeline-it-quietly-dropped-38-of-rows-57ol",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
+      "summary": "An exploration into deploying 16 AI agents to handle and argue small claims cases highlights their practical limitations and requirements.",
+      "source": "Dev.to",
+      "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "From Self-Sustaining Agents to \"Binge Building\": Are We Entering Software’s Avatar Era?",
+      "summary": "An analytical look at how self-sustaining AI agents are shifting modern software engineering toward rapid, automated building paradigms.",
+      "source": "Dev.to",
+      "url": "https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "summary": "This paper proposes Denoising Predictive Coding as a robust framework for end-to-end generative world modeling.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.07941",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+      "summary": "NatureSwarm introduces decentralized, nature-inspired coordination strategies to improve scaling in multi-agent LLM systems.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.06455",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "One knowledge base under Claude, ChatGPT and Codex: what building an MCP server with per-person permissions taught us",
+      "summary": "A practical guide and retrospective on building a unified Model Context Protocol (MCP) server with granular user permissions.",
+      "source": "Dev.to",
+      "url": "https://dev.to/codna/one-knowledge-base-under-claude-chatgpt-and-codex-what-building-an-mcp-server-with-per-person-2oio",
+      "score": 7,
+      "category": "open-source"
+    },
+    {
+      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "summary": "MobileWorld-Safety offers a comprehensive benchmarking suite to evaluate the safety and compliance of autonomous mobile-use AI agents.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.07271",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "summary": "Saturday Night Live satirized the recent high-profile Senate hearing featuring Nvidia CEO Jensen Huang.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "score": 6,
+      "category": "industry"
+    },
+    {
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary": "US Attorney General Todd Blanche has publicly stated that he believes Nvidia did not commit any criminal offenses.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "score": 6,
+      "category": "industry"
+    }
+  ]
+}
