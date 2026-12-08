@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "summary": "Vidu S3 introduces advanced real-time video interaction, editing, and code-driven gaming capabilities.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.05429",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "summary": "Instinct and DoorDash are partnering to introduce autonomous agent-led delivery operations.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "Nvidia&#8217;s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "A confidential agreement between Nvidia and Beijing regulators reportedly aided Chinese AI labs in accelerating their development.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "summary": "Vitalik Buterin explores the inner workings of AI-discovered sub-n-log-n multiplication algorithms.",
+      "source": "Lobste.rs",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "summary": "This research transforms real-world street data into fully programmable driving simulation worlds.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.11222",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary": "Suno is launching a new music label to challenge traditional definitions and classifications of AI-generated music.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+      "summary": "A comprehensive roadmap outlines the progression toward self-evolving robots through embodied intelligence.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.05701",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+      "summary": "ReEmbody enables robots to learn new embodiments through zero-shot cross-embodiment data transfer.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.11007",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
+      "summary": "UniGaussianGPT unifies the comprehension and generation of composable 3D Gaussian scenes autoregressively.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.07585",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages",
+      "summary": "Bielik 11B v3.2 delivers advanced multilingual continual pre-training and post-training for European languages.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.10041",
+      "score": 8,
+      "category": "open-source"
+    },
+    {
+      "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+      "summary": "TraceGate proposes a framework for cross-runtime trace normalization and quality control in local AI agents.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.08011",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "State Tokens for Learning Agents: Steering Values After Training",
+      "summary": "State Tokens introduce a novel method for steering values and behaviors in learning agents post-training.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.08012",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+      "summary": "EdgeTal implements on-device agentic retrieval-augmented generation to ensure privacy in talent discovery.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.08013",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "ManyUp: Multi-View Any Feature Upsampling",
+      "summary": "ManyUp presents a new technique for multi-view feature upsampling across diverse visual domains.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.10935",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+      "summary": "LoopMax introduces aggressive speculative decoding strategies tailored for looped transformer architectures.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.11533",
+      "score": 7,
+      "category": "research"
+    }
+  ]
+}
