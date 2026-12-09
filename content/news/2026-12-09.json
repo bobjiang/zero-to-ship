@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "summary": "Microsoft urges lawmakers to enact stricter regulations as autonomous AI agents increasingly operate beyond human oversight.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "score": 10,
+      "category": "industry"
+    },
+    {
+      "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+      "summary": "A comprehensive open-source study investigates the exact limits and benefits of benchmark optimization during post-training.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.09708",
+      "score": 9,
+      "category": "open-source"
+    },
+    {
+      "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+      "summary": "Researchers introduce an innovative architecture enabling full-duplex voice models to process thoughts concurrently while speaking.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.12517",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "summary": "A new evaluation measures how significantly the execution harness impacts the overall performance of coding agents.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.05657",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet",
+      "summary": "Google integrates its advanced Nano Banana 3 model directly into Search to handle sophisticated image creation and editing tasks.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "score": 8,
+      "category": "product"
+    },
+    {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "summary": "Startup Concept secures funding to build collaboration and workflow tools specifically designed for workplace AI agents.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "summary": "This benchmark tests the limits of recursive self-improvement in AI systems via automated executable research tasks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.12838",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "summary": "A new benchmark evaluates medical LLMs specifically for clinical safety, empathetic communication, and dangerous sycophancy.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11759",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "OpenAI details its scaled approach to handling critical software vulnerabilities using automated AI assistance.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "summary": "AmphionLive offers an open-source framework for building responsive, full-duplex conversational voice agents.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.13684",
+      "score": 7,
+      "category": "open-source"
+    },
+    {
+      "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+      "summary": "An insightful essay explores the foundational mechanics of AI through the lenses of compression, search, and pattern-matching.",
+      "source": "Lobste.rs",
+      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "summary": "A feedforward method enables the automated generation of 3D program structures directly from a single 2D image.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.11712",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Agent Infrastructure Is Relearning Workflow Engines. The Hard Way",
+      "summary": "An analysis explores how modern AI agent infrastructure is rediscovering traditional workflow management challenges.",
+      "source": "Dev.to",
+      "url": "https://dev.to/debashish_ghosal/agent-infrastructure-is-relearning-workflow-engines-the-hard-way-1hge",
+      "score": 6,
+      "category": "industry"
+    },
+    {
+      "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+      "summary": "Researchers propose a verifiable framework for securely managing recursive self-improvement in core AI infrastructure.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.11567",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop",
+      "summary": "A practical benchmark tests 19 popular language models for their ability to follow AGENTS.md guidelines and reduce bloat.",
+      "source": "Lobste.rs",
+      "url": "https://blog.goose.love/posts/agents-md-benchmarks/",
+      "score": 6,
+      "category": "open-source"
+    }
+  ]
+}
