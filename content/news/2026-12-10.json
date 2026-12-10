@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+      "summary": "CausalViT offers a native causal vision encoder capable of scaling efficiently to millions of tokens.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.11463",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "summary": "Former Palantir engineers have achieved a massive $1.35 billion valuation by focusing on the enterprise gaps that current AI coding assistants overlook.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "OpenAI collaborates with Moonshot to deploy proactive safety interventions aimed at mitigating violence-related risks in chat applications.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+      "summary": "Researchers demonstrate via the Erasure Index that current machine unlearning techniques often leave recoverable traces of sensitive data.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.05870",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+      "summary": "A new benchmark evaluates vision-language models on their ability to accurately perceive psychological and physiological states from facial expressions.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.13820",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Coding2Anything",
+      "summary": "Researchers introduce Coding2Anything, a novel framework bridging code generation with diverse multimodal applications.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.11844",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "summary": "Nvidia has raised significant operational and market warnings regarding future headwinds facing its core hardware business.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": "Google announces that subscribers can now utilize their AI Ultra plan directly inside supported software coding agents.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "score": 8,
+      "category": "product"
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI showcase how advanced generative models are transforming modern automotive styling and workflow design.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "summary": "OpticsLab explores the feasibility of employing autonomous large language model agents to execute physical optics experiments.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.13082",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+      "summary": "Spec2Repo tests the capability of coding agents to autonomously build complete software repositories directly from high-level behavioral specs.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.13254",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "summary": "Carl Pei outlines Nothing's ambitious strategy to disrupt the growing market for dedicated AI wearable devices.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+      "summary": "WeMM-Embedding-Omni pushes the boundaries of vector embeddings across multiple disparate modalities and large scales.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.15097",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "summary": "A new benchmark, TWMI-Bench, standardizes the evaluation of active visual agents operating across complex multi-image inputs.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.13699",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
+      "summary": "SAMTok-v2 introduces an advanced flexible-prompt object tokenizer trained on massive dense grounded datasets.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.14240",
+      "score": 7,
+      "category": "research"
+    }
+  ]
+}
