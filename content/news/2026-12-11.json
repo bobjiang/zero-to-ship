@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "summary": "This comprehensive paper surveys the foundations, representations, and benchmarks in 3D coding methodologies for AI systems.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.17181",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "Object Anchor: Scaling Instance-Centric Generative Video Rendering",
+      "summary": "Object Anchor introduces a novel approach for scaling instance-centric generative video rendering with high fidelity.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.14777",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "summary": "Researchers explore methods to effectively understand and leverage latent knowledge embedded within large foundation models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.17246",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "summary": "The AI agent Instinct has launched a standalone application in anticipation of its upcoming removal from WhatsApp.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "score": 8,
+      "category": "product"
+    },
+    {
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "summary": "Nvidia CEO Jensen Huang outlines a strategic plan to curb the unauthorized diversion of high-end AI chips.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Search Live adds new visual responses for your voice conversations",
+      "summary": "Google Search Live has been updated to include dynamic visual responses during active voice conversations.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "score": 8,
+      "category": "product"
+    },
+    {
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "summary": "PyRUA-Coder 1.0 presents a framework targeting real-time open-world robot execution and coding tasks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.17172",
+      "score": 7,
+      "category": "open-source"
+    },
+    {
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "summary": "Qwen-SVG demonstrates unified cross-modal generation spanning vision, language, and audio using pure code representations.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.15631",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+      "summary": "MiDiVLA introduces multi-scale decoupled latent actions for pretraining vision-language-action models on internet video data.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.16918",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "New updates to SynthID Detector",
+      "summary": "Google has announced significant functional updates to its SynthID AI content detection tool.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "score": 7,
+      "category": "product"
+    },
+    {
+      "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
+      "summary": "This research explores efficient multi-lora training strategies that remove strict device synchronization requirements.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.15016",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Can Coding Agents Build Search Engines?",
+      "summary": "An evaluation of modern coding agents to determine their capability to autonomously build functional search engines from scratch.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.16984",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+      "summary": "A novel streaming 3D Gaussian Splatting architecture leveraging token memory retrieval for long sequences.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.17335",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "summary": "This paper proposes using language model programs acting as code and pixels to enhance image diffusion generation.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.17346",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+      "summary": "KTransformers-FineTune offers layout-aware and schedule-optimized heterogeneous fine-tuning for mixture-of-experts models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.13730",
+      "score": 6,
+      "category": "open-source"
+    }
+  ]
+}
