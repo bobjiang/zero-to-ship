@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "OpenAI has officially announced the release of GPT-6.3 Astra, expanding the boundaries of multimodal capability and model responsiveness.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "score": 10,
+      "category": "product"
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla successfully leveraged specialized AI cybersecurity tools to identify 146 distinct vulnerabilities within the Firefox codebase.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "summary": "Researchers introduce Qwen-SVG, a unified framework capable of handling vision, language, and audio generation tasks through pure code representations.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "summary": "A prominent autonomous vehicle pioneer has unveiled a novel shape-shifting delivery robot designed for complex urban navigation.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "summary": "A new startup utilizing aerospace thermal management techniques has secured $320 million in funding to address escalating data center cooling challenges.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+      "summary": "This paper presents StruC, a new method for generating structured vector graphics using contour latent flow modeling.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.15910",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+      "summary": "A novel technique improves character animation by utilizing instruction contrast to enable precise, text-guided motion synthesis.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.15464",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "summary": "The study explores improving web search agents through recursive self-improvement and evolutionary search strategies rather than static weight updates.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.15230",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Why Agentic Coding Feels More Draining Than Manual Coding",
+      "summary": "Google researchers analyze the cognitive friction and fatigue developers experience when managing autonomous agentic coding workflows.",
+      "source": "Lobste.rs",
+      "url": "https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding/",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Real-Time VLAs with World Model Foresight",
+      "summary": "Vision-Language-Action models are enhanced with predictive world models to achieve real-time physical reasoning and execution.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.17132",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+      "summary": "Researchers demonstrate 4K4World, enabling high-resolution photorealistic 3D Gaussian splatting feed-forward generation.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.01299",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+      "summary": "Planopolis transforms flat single layouts into fully realized, realistic 3D urban environments using generative pipelines.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.16851",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+      "summary": "MobileRUA introduces an integrated agent framework designed specifically for complex mobile robotic manipulation in household settings.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.14377",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "summary": "An audit study reveals that generative AI resume screening evaluation outcomes heavily depend on subjective benchmark design choices.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.15599",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+      "summary": "JoyAI-Retail-VL is introduced as a specialized multimodal foundation model tailored for native e-commerce tasks and visual understanding.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.16321",
+      "score": 7,
+      "category": "open-source"
+    }
+  ]
+}
