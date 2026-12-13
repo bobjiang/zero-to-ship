@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+      "summary": "This research introduces Causal Self Forcing, demonstrating that causal teachers outperform bidirectional teachers in interactive video model distillation.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.38678",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former safety employees from major AI labs are actively lobbying lawmakers to implement stricter oversight on their former employers.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection",
+      "summary": "H2-DETR proposes a hierarchical hybrid vision transformer designed to achieve efficient, real-time object detection.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.14489",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "summary": "A novel agentic approach utilizes point tracks to enable precise and intuitive video motion editing.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.17336",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "summary": "Recent reports suggest that OpenAI is experiencing a significant slowdown in its rapid revenue growth trajectory.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+      "summary": "The paper introduces efficient semi-continuous diffusion large language models to bridge discrete and continuous token spaces.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.16310",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "Reports indicate that Google has temporarily paused its ongoing collaboration with data labeling startup Mercor.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+      "summary": "This paper presents a context-aware sparse inference technique to optimize visual editing tasks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.16694",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
+      "summary": "Researchers propose a method to seamlessly transform standard third-person video recordings into realistic first-person perspectives.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.16424",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+      "summary": "VITRO uses Gaussian ray tracing to accurately extract and reconstruct objects trapped inside refractive containers.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.17345",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors",
+      "summary": "This work enables consistent generation of multi-agent virtual worlds by utilizing spatial 3D anchors.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.09618",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+      "summary": "FORM-HOI delivers a massive 4D dataset and markerless tracking pipeline to advance human-object interaction research.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.15683",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
+      "summary": "C^{3}-Edit offers a new framework for handling complex, multi-constraint, instruction-guided image editing.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.16893",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "DONK: Multiplayer World Models with Generative World State",
+      "summary": "DONK introduces multiplayer world models capable of maintaining and generating dynamic shared world states.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.17162",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "DocuMind: a PDF Q&A app with verifiable citations (FastAPI, LangChain, Gemini, RAGAS, React and Expo)",
+      "summary": "DocuMind is an open-source implementation of a verifiable citation-backed PDF question-answering app using modern AI stacks.",
+      "source": "Dev.to",
+      "url": "https://dev.to/aassabhiba/documind-a-pdf-qa-app-with-verifiable-citations-fastapi-langchain-gemini-ragas-react-and-48m0",
+      "score": 6,
+      "category": "open-source"
+    }
+  ]
+}
