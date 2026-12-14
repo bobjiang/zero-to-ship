@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "summary": "This paper introduces LingSante-3.1-flash, a new model designed to push the boundaries of medical intelligence and healthcare AI applications.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.16318",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "summary": "An audit of Anthropic's formalisation of Fermat's Last Theorem evaluates semantic fidelity in autonomous mathematical reasoning.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+      "summary": "Qwen-Image-2.1 is released as a powerful and rapid open-source foundation model for high-quality image generation.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.18943",
+      "score": 9,
+      "category": "open-source"
+    },
+    {
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "summary": "Lento 1.0 presents a novel approach to real-time generalist robotics using minimal-complete interfaces for enhanced agent capabilities.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.18627",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "summary": "Researchers demonstrate a method for converting local robotic experiences into universally transferable skills across different robot platforms.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.17072",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "summary": "This study explores the capability of large language models to autonomously generate and optimize financial trading strategies.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+      "summary": "This research proposes an action-conditioned video world model designed to serve as a comprehensive data platform for generalist robotics.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.18985",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow",
+      "summary": "SiliconCoder introduces specialized machine learning techniques for professional coding across the entire semiconductor design flow.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.09384",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "summary": "A new framework addresses the separation of answer correctness from evidence provenance in RAG systems applied to complex engineering standards.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+      "summary": "WaveRL leverages reinforcement learning to improve expressive speech distillation in large audio-language architectures.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.18324",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summary": "Industry analysts speculate on Apple's ambitious hardware roadmap for 2027, including potential smart glasses and new iPhone variants.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Recent data and user feedback indicate that safety features and guardrails remain the top request among enterprise and consumer Claude users.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+      "summary": "CoWISE presents a joint training methodology for LLM agents and world models to better understand and utilize environmental information.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.18226",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "summary": "Google announces a major geographic and linguistic expansion for its Playground AI creation tools.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "score": 6,
+      "category": "product"
+    },
+    {
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "summary": "Google Research details a collaborative initiative to build tailored AI research assistants for policymakers in South Africa.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "score": 6,
+      "category": "research"
+    }
+  ]
+}
