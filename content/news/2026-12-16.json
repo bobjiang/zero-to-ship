@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "AI safety auditing firm Goodfire has secured a massive $200 million funding round at a $2.1 billion valuation.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary": "Insurance giant Allstate confirmed that a recent major technology outage was the result of sophisticated AI-driven cyberattacks.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "Google DeepMind details how the Gemini 4 model is being deployed to significantly accelerate scientific discoveries.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "Google Labs has introduced an updated preview of a creative agent within Google Flow designed to be more helpful.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "score": 8,
+      "category": "product"
+    },
+    {
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "summary": "Researchers propose 360°-JEPA, showing that latent prediction is a powerful paradigm for advanced model architectures.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.22573",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "summary": "Meta is launching its Muse offering in India following changes to its messaging platform ecosystem.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "summary": "HiDream Video introduces native generation capabilities aimed at advancing physical and causal intelligence in interactive worlds.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.22396",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "summary": "This paper presents an agentic world model capable of dynamically expanding its environment in real time.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.22951",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo)",
+      "summary": "A live demonstration explores whether Model Context Protocol applications could fundamentally change web interaction paradigms.",
+      "source": "Dev.to",
+      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+      "score": 7,
+      "category": "product"
+    },
+    {
+      "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
+      "summary": "A developer shares vulnerability findings and fixes after running dozens of prompt injection tests against an AWS AI Site Reliability Engineer.",
+      "source": "Dev.to",
+      "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
+      "score": 7,
+      "category": "product"
+    },
+    {
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "summary": "A new benchmark, AV-DuplexBench, evaluates complex interaction dynamics in full-duplex audio-visual dialogue systems.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.11004",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
+      "summary": "Delta-Softmax Attention proposes constant-memory scaling and unbounded recall mechanisms for large language models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.20844",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+      "summary": "InnovatorVL-v2 emerges as a new multimodal large language model tailored for complex scientific and industrial discovery tasks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.21257",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+      "summary": "LiveSpace introduces real-time reasoning and online spatial memory capabilities for streaming spatial intelligence applications.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.18693",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "I Built a Claude Code Skill That Fixes Your Web App Instead of Just Scoring It",
+      "summary": "A developer showcases a custom Claude Code skill that goes beyond code analysis to actively fix web application bugs.",
+      "source": "Dev.to",
+      "url": "https://dev.to/devpato/i-built-a-claude-code-skill-that-fixes-your-web-app-instead-of-just-scoring-it-6dg",
+      "score": 6,
+      "category": "product"
+    }
+  ]
+}
