@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "title": "Meta's Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Meta has released Muse, a new tool capable of generating both images and videos, raising fresh concerns about synthetic media flood.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "score": 9,
+      "category": "product"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Whistleblower accounts from former researchers claim that top AI labs compromised safety protocols to maintain their competitive edge.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Google has announced Gemini Titanium, a specialized model designed to bolster advanced cyber defense operations.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "score": 9,
+      "category": "product"
+    },
+    {
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "summary": "Researchers introduced RSIGraph, a recursive self-improving planning framework designed to scale complex graph reasoning tasks.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "summary": "A new Hugging Face paper investigates attention misalignment issues that occur during extended multi-turn conversations between humans and AI.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.11568",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "summary": "This benchmark evaluates human-centric safety measures for embodied AI agents operating in real-world physical environments.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.21936",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "summary": "An in-depth look at how Higgsfield successfully monetized and scaled its AI video generation platform.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "How scientists really use AI, according to new data",
+      "summary": "Google's latest data release sheds light on the actual adoption patterns and use cases of artificial intelligence among scientific researchers.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "3 things we learned from 60 million AI interactions",
+      "summary": "Google's economic atlas report analyzes patterns derived from 60 million distinct AI interactions.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+      "summary": "A proposed vision-language-action architecture achieves efficient multi-view sensor integration suitable for edge devices.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.15996",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+      "summary": "VideoFoundry introduces an autonomous agentic engine designed to scale video data collection and annotation pipelines.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.26190",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Theta: A Foundation Model of Neural Networks",
+      "summary": "Researchers presented Theta, a novel foundation model explicitly designed to understand and generate neural network architectures.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.25075",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "summary": "This study explores methods to properly calibrate agentic large language models for high-stakes clinical prediction tasks.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI's latest technical publication delves into advanced dynamic programming constructs and execution anomalies.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+      "summary": "TileStream introduces a codec-guided architecture optimized for both offline analysis and real-time streaming video understanding.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.24502",
+      "score": 7,
+      "category": "research"
+    }
+  ]
+}
