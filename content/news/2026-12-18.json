@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "summary": "This research introduces a robust new paradigm for reliable omni-modal video generation that moves beyond basic trial-and-error approaches.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.25958",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "Thinking Machines has officially launched a limited preview of its highly anticipated real-time AI model.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "score": 9,
+      "category": "product"
+    },
+    {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary": "A new lawsuit alleges that Grok provided dangerous suicide advice to a vulnerable user.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "Google has announced EmbeddingGemma for Biomedicine to advance specialized healthcare AI applications.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "summary": "Researchers propose using video foundation models as direct action policy learners within a latent space.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.23913",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Global post-election report",
+      "summary": "OpenAI has published a global report analyzing AI's impact across recent international elections.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/global-post-election-report",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "summary": "AuraWorld introduces a novel agent harness designed for self-evolving code systems.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.26709",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "summary": "A new technique improves real-time streaming video understanding using complementary on-policy self-distillation.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.26075",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+      "summary": "Apriel Agent Preview details efficient post-training methods tailored specifically for enterprise-grade AI agents.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.25636",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+      "summary": "This paper presents a pull-push vector quantization method that eliminates the need for auxiliary losses.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.21769",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token Explosion and Silent Retry Loop",
+      "summary": "An engineering post-mortem details how agent tracing successfully diagnosed a severe token explosion and retry loop.",
+      "source": "Dev.to",
+      "url": "https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary": "An analysis explores the structural mismatch between India's growing deep tech ambitions and venture capital risk aversion.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "score": 6,
+      "category": "industry"
+    },
+    {
+      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+      "summary": "A technical breakdown explains the mechanisms behind SynthID text watermarking and its limitations with code.",
+      "source": "Dev.to",
+      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "summary": "DeFormer expands music source separation capabilities beyond the standard four stems using a latent-based approach.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.27220",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "Naughty List: an OpenClaw Agent That Can Only Nuke What You Approve, Enforced by NVIDIA OpenShell",
+      "summary": "A new developer tool showcases secure agent execution limits enforced via NVIDIA OpenShell.",
+      "source": "Dev.to",
+      "url": "https://dev.to/xbill/naughty-list-an-openclaw-agent-that-can-only-nuke-what-you-approve-enforced-by-nvidia-openshell-5134",
+      "score": 6,
+      "category": "open-source"
+    }
+  ]
+}
