@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "OpenAI launches GPT-Live-1.2, introducing advanced capabilities for real-time, full-duplex video interactions.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "score": 10,
+      "category": "product"
+    },
+    {
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "summary": "ESPA proposes an efficient approach for running trillion-parameter personal assistants securely on consumer hardware.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.29160",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI details frameworks and methodologies for effectively measuring human oversight in AI-driven research processes.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "summary": "This large-scale study evaluates speech deepfake detection performance across various foundation models and benchmarks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.23279",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "summary": "ARC-AGI-3D introduces a new benchmark for evaluating task execution from abstract goals within simulated 3D environments.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "summary": "Anthropic announced an expansion of its safety safeguards specifically tailored for advanced AI research.",
+      "source": "Lobste.rs",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The EFF has urged Google to provide an option to disable AI summaries in search results while releasing a browser extension to remove them.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "An analysis explores the growing tension between Anthropic's cautious development pace and Wall Street's push for rapid AI acceleration.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "OpenAI engineers discuss the design and implementation of the new dynamic Intelligent UI within ChatGPT.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "score": 8,
+      "category": "product"
+    },
+    {
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "summary": "WorldAtlas provides a comprehensive benchmark designed to evaluate and advance large-scale world generation models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.29238",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "summary": "Recurva explores an explicit recursive self-improvement technique utilizing nested training loops for language models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.29132",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+      "summary": "A practical exploration of AI agent guardrails highlights the critical challenges of intent alignment in real-world deployments.",
+      "source": "Dev.to",
+      "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+      "summary": "Venture capitalist Martin Casado shares an optimistic perspective on AI security and why an existential cyber apocalypse is unlikely.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Google reflects on its major research milestones and technological advancements achieved throughout 2026.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "Introducing Cometflow IDE — An Open-Source AI Development Workspace Built for Developers",
+      "summary": "Cometflow IDE launches as an open-source development workspace tailored specifically for modern AI-powered applications.",
+      "source": "Dev.to",
+      "url": "https://dev.to/necoz/introducing-cometflow-ide-an-open-source-ai-development-workspace-built-for-developers-5490",
+      "score": 7,
+      "category": "open-source"
+    }
+  ]
+}
