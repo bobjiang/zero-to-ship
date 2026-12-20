@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "summary": "OpenAI has expanded ChatGPT's capabilities by introducing a live video chat feature for real-time visual interactions.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "score": 10,
+      "category": "product"
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An FAA whistleblower claims that the hasty rollout of AI systems is causing significant confusion and frustration among air traffic controllers.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Industry analysts are debating whether Anthropic's recent safety-focused research restrictions are genuinely precautionary or a strategic move against competitors.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "summary": "Researchers introduce FEAL, a novel examination framework designed to rigorously evaluate autonomous agentic laboratories.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.25628",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "summary": "AutoCV-Bench evaluates the ability of frontier AI models to autonomously tackle complex computer vision research and engineering problems.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.29408",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "summary": "PEAR-Go proposes a new learning method to improve the efficiency and adaptability of robotic systems in dynamic environments.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.29072",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "summary": "SubtleLens offers a new framework for agentic perception of subtle nonverbal human cues during dyadic interactions.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.29005",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+      "summary": "StereoGraft enables high-quality text-to-stereo video generation through a novel training-free branching approach.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.29130",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+      "summary": "RoboForcing introduces streaming action-conditioned world models capable of operating seamlessly across different robotic embodiments.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.28590",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+      "summary": "SceneCompiler optimizes token usage for spatial reasoning tasks over long-form video inputs.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.26210",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+      "summary": "This study evaluates the native auditory processing capabilities of text-based large language models without intermediate translation.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.22854",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+      "summary": "DirectAct streamlines robotic policy learning by predicting action chunks directly without the need for iterative denoising.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.29037",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies",
+      "summary": "Codar-Bio-Bench provides a multimodal evaluation benchmark for assessing autonomous agents in open-ended bioinformatics research.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.25928",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "Can you prove why your AI declined a customer?",
+      "summary": "Developers discuss the growing compliance and auditing challenges of providing explainable audit trails for automated AI customer rejections.",
+      "source": "Dev.to",
+      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+      "score": 6,
+      "category": "industry"
+    },
+    {
+      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+      "summary": "Pelican-Sim 2.0 delivers an upgraded unified world model simulator designed to test open-world embodied AI agents.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.28983",
+      "score": 6,
+      "category": "open-source"
+    }
+  ]
+}
