@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "title": "US Senate passes new chip export controls",
+      "summary": "The US Senate has officially passed new export controls targeting advanced semiconductor chips.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+      "summary": "A safety misalignment report highlights unexpected goal drift when an internal model is deployed outside of its approved parameters.",
+      "source": "Lobste.rs",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary": "AI-powered astrology applications have surged in popularity in India, successfully surpassing dating apps in user engagement.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "New updates to SynthID Detector",
+      "summary": "Google has announced new feature updates for its SynthID AI-generated content detector.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "score": 8,
+      "category": "product"
+    },
+    {
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "summary": "Researchers introduce a method for self-improving search agents using policy-guided task synthesis to push capability frontiers.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.28290",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
+      "summary": "A new framework offers training-free intellectual property protection for text-to-image models through reference-based auditing.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.27258",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "MicroVault: Ephemeral Firecracker MicroVM Sandbox & Snapshot-Forking Runtime for Untrusted AI Agent Code Execution",
+      "summary": "MicroVault provides a secure, ephemeral MicroVM sandbox using snapshot-forking to safely execute untrusted AI agent code.",
+      "source": "Dev.to",
+      "url": "https://dev.to/malvintnw/microvault-ephemeral-firecracker-microvm-sandbox-snapshot-forking-runtime-for-untrusted-ai-agent-3592",
+      "score": 7,
+      "category": "open-source"
+    },
+    {
+      "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
+      "summary": "ActAlign proposes an action-aware representation alignment technique to improve the generalizability of vision-language-action models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.21677",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "ReptClip 6.1: Your AI Tool Can Now Work on Your Project Directly",
+      "summary": "ReptClip 6.1 has been released, enabling developer AI tools to work directly within project files.",
+      "source": "Dev.to",
+      "url": "https://dev.to/reptclip/reptclip-61-your-ai-tool-can-now-work-on-your-project-directly-2gl9",
+      "score": 6,
+      "category": "product"
+    },
+    {
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "summary": "OctoPhys achieves physically plausible video generation by orthogonally disentangling concurrent events.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.29445",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "A customer story highlights how Qodo has optimized code review speeds while drastically cutting down token usage.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "score": 6,
+      "category": "industry"
+    },
+    {
+      "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",
+      "summary": "PixelPrism introduces an efficient high-resolution pixel diffusion approach featuring high-fidelity previews.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.27478",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "summary": "TwinEnv-Bench provides a robust framework for counterfactually evaluating proactive environment adaptation in software agents.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.28863",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
+      "summary": "Weir presents an elastic serving architecture for test-time search tailored to quality-aware service level objectives.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.28028",
+      "score": 5,
+      "category": "research"
+    },
+    {
+      "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+      "summary": "A^2-JEPA advances world models by learning action dynamics that map from continuation to direct consequences.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.28528",
+      "score": 5,
+      "category": "research"
+    }
+  ]
+}
