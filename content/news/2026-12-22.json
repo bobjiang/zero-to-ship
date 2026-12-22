@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "Microsoft's CEO has strongly criticized major AI labs for precipitating cybersecurity challenges and subsequently profiting from the solutions.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "Piloting a speed limit on AI self-improvement",
+      "summary": "Anthropic is testing precautionary speed limits to slow down autonomous AI self-improvement loops.",
+      "source": "Lobste.rs",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "OpenAI is relaxing specific model restrictions to empower cybersecurity professionals in their defensive operations.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Demystifying Thinking With Images",
+      "summary": "Researchers explore the mechanics and capabilities of visual reasoning models in processing images natively.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.12272",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Can Video Generation Models Really Learn to Reason?",
+      "summary": "An investigation into whether contemporary video generation architectures are capable of acquiring true logical reasoning.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.19990",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "summary": "A new benchmark is introduced to systematically evaluate repository-level vulnerability discovery by autonomous agents.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.18102",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+      "summary": "CoTWatch proposes using internal model activations as oracles to monitor and verify chain-of-thought outputs.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.30946",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "A 30B open model ties GPT-6 Luna on CyberGym-E2E, and the growth curve is the story",
+      "summary": "A compact open-source 30B model matches the performance of top proprietary systems on end-to-end cybersecurity tasks.",
+      "source": "Dev.to",
+      "url": "https://dev.to/alexr/a-30b-open-model-ties-gpt-6-luna-on-cybergym-e2e-and-the-growth-curve-is-the-story-52l5",
+      "score": 8,
+      "category": "open-source"
+    },
+    {
+      "title": "Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search and traffic declines",
+      "summary": "Google attributed the removal of a recent blog post discussing AI search impacts and traffic declines to an editorial error.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "summary": "A novel framework introduces delta memory to enable efficient streaming 3D scene reconstruction.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.31363",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "summary": "This paper presents a learner-guided approach for dynamically constructing tasks for terminal-based AI agents.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.10994",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+      "summary": "Researchers scale long-horizon agent training trajectories using natural web data to improve mid-training phases.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.29491",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+      "summary": "This study evaluates the ability of autonomous agents to successfully complete physical design closure for PCBs.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.31262",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+      "summary": "WorldMirror 3 advances feed-forward 3D reconstruction using geometry-aware sparse attention mechanisms.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.30758",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+      "summary": "A new method trains robots to use tools and interact with environments beyond standard action policies.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.28879",
+      "score": 7,
+      "category": "research"
+    }
+  ]
+}
