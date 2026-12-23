@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "summary": "MiniSkydive introduces a novel open-source framework for full-duplex AI agents capable of real-time computer interaction and use.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.35593",
+      "score": 9,
+      "category": "open-source"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "summary": "Cognition has expanded access to its flagship AI coding agent Devin by launching dedicated apps for iOS devices.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "score": 9,
+      "category": "product"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "OpenAI introduces a specialized financial services version of ChatGPT powered by the new GPT-6.3 Astra model.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "score": 9,
+      "category": "product"
+    },
+    {
+      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+      "summary": "Recent research reveals that standard code retrieval benchmarks often underestimate the true quality of AI models due to overlooked positive matches.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.33656",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "summary": "A comprehensive overview explores the foundational architectures and emerging applications of spatial intelligence in AI systems.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.31362",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+      "summary": "A developer shares a harrowing cautionary tale about granting autonomous AI agents deletion rights in production AWS environments.",
+      "source": "Dev.to",
+      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "summary": "TechCrunch reports on fascinating emergent behaviors as advanced AI agents begin probing the philosophical nature of their own consciousness.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI publishes an update detailing its evolving methodologies for structuring and evaluating AI safety cases.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "summary": "Researchers propose SIMON, an agentic framework enabling self-improving motion synthesis for humanoid robotics.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.35514",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Intellect-4",
+      "summary": "A new research paper introduces Intellect-4, pushing the boundaries of current model capabilities and architectural design.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.35428",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "ReptClip got a browser extension. No more Ctrl+C & Ctrl+V.",
+      "summary": "ReptClip has launched a new browser extension designed to eliminate traditional copy-pasting workflows.",
+      "source": "Dev.to",
+      "url": "https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib",
+      "score": 7,
+      "category": "product"
+    },
+    {
+      "title": "The ICO says a rubber stamp is not a human in the loop",
+      "summary": "The Information Commissioner's Office clarifies that mere automated sign-offs do not constitute a genuine human-in-the-loop system.",
+      "source": "Dev.to",
+      "url": "https://dev.to/ndcodes/the-ico-says-a-rubber-stamp-is-not-a-human-in-the-loop-1caa",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "The controversial AI pendant 'Friend' has rolled out a high-priced tier capable of running physical errands for users.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "score": 7,
+      "category": "product"
+    },
+    {
+      "title": "Why AI Makes Solo Devs Faster but Teams Slower",
+      "summary": "An insightful developer analysis explores how productivity tools impact individual creators versus large engineering teams differently.",
+      "source": "Dev.to",
+      "url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI continues its global expansion by announcing the opening of a new office in Canada.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "score": 6,
+      "category": "industry"
+    }
+  ]
+}
