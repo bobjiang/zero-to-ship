@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
+      "summary": "OpenAI CEO Sam Altman has called for the establishment of a new federal agency to oversee AI safety and address growing regulatory concerns.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "An inside look reveals how Anthropic is heavily leveraging autonomous AI agents to drive internal workflows, pushing human workers to keep pace.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "Animating worlds",
+      "summary": "OpenAI showcases new generative capabilities focused on animating complex 3D virtual worlds from text and image prompts.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/animating-worlds",
+      "score": 9,
+      "category": "product"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI details Voyager, a new initiative pushing the boundaries of autonomous exploration and task execution in digital environments.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/voyager",
+      "score": 9,
+      "category": "product"
+    },
+    {
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "summary": "Researchers introduce dedicated memory writing mechanisms to improve long-term retention and context management in autonomous AI agents.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.37536",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "summary": "A new benchmark evaluates the performance and reliability of AI agents deployed directly onto live production systems.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "Palo Alto Networks is expanding its cybersecurity portfolio by acquiring Terra Security to combat emerging AI-driven threats.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "(Why) Are AI Models Dishonest?",
+      "summary": "A new research study investigates the underlying causes of deceptive and dishonest outputs in large language models.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+      "summary": "This paper evaluates LLM agents against human experts in the complex domain of analog integrated circuit layout design.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.35410",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+      "summary": "LiveGeneBench provides a rigorous evaluation framework for testing AI agents on real-world human genetic discoveries.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.34691",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+      "summary": "Research shows that providing rich situational context matters far more to LLM decision-making than complex prompt engineering tricks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.36623",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+      "summary": "A novel text-only training approach is proposed to enable seamless, streaming omni-modal AI interactions.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.38500",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "summary": "WorldRUA introduces zero-shot robotic agents equipped with native world models for better physical reasoning.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.38306",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+      "summary": "This study highlights flaws in using panels of LLM judges by showing that high agreement does not equate to true human alignment.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.36354",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "summary": "Atlas presents a persistent spatial memory system designed to improve map-grounded generation in 3D virtual worlds.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.35528",
+      "score": 7,
+      "category": "research"
+    }
+  ]
+}
