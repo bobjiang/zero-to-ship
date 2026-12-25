@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "summary": "WebsiteBench is a new benchmark evaluating whether AI agents can successfully rebuild websites purely through browser exploration.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.39766",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "OpenAI highlights how GPT-Ada is assisting physicists in making breakthroughs on long-standing problems.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "The popular task management app Things has added integrations for both ChatGPT and Claude.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "score": 8,
+      "category": "product"
+    },
+    {
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "summary": "Agent-Venus introduces new methods for advancing both capabilities and safety in efficient agentic AI systems.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.39625",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "summary": "Multivac-RSI proposes a unified loop and gating mechanism to enable general recursive self-improvement in AI models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.39353",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "summary": "WorldVerse presents a novel approach to composing arbitrary views into a single traversable virtual world.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.39578",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "summary": "LLaVA-OneVision-2.5 introduces codec-native architectures for full-frame-rate video streaming intelligence.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.38897",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "MoRA-World: A World Robots Can Practice In",
+      "summary": "MoRA-World offers a simulated environment specifically designed for training and practicing robotic policies.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.40964",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Claude Code email leak: a prompt rule is not a privacy boundary",
+      "summary": "A security analysis highlights how prompt rules failed to act as secure privacy boundaries in Claude Code.",
+      "source": "Dev.to",
+      "url": "https://dev.to/alexr/claude-code-email-leak-a-prompt-rule-is-not-a-privacy-boundary-118l",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "Safe Automated Research",
+      "summary": "This research paper explores frameworks for conducting safe automated scientific research using AI systems.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39815",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "summary": "A position paper discussing the transition from isolated autonomous agents to fully self-evolving organizational structures.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.31967",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "OpenAI Sound Generation Is Live in ChatGPT and Codex: Stereo Effects and Music Without Leaving Your Editor",
+      "summary": "OpenAI has rolled out direct sound and music generation features inside ChatGPT and Codex workflows.",
+      "source": "Dev.to",
+      "url": "https://dev.to/paullovelace/openai-sound-generation-is-live-in-chatgpt-and-codex-stereo-effects-and-music-without-leaving-your-1o3f",
+      "score": 7,
+      "category": "product"
+    },
+    {
+      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "summary": "This paper proposes letting AI agents execute their memories as programs rather than simply rereading text logs.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.38570",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "summary": "PixRenderer introduces a VAE-free streaming architecture for generative reference rendering.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41443",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "summary": "An investigation into how natural language representations improve context preservation during multi-agent handoffs.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.40097",
+      "score": 6,
+      "category": "research"
+    }
+  ]
+}
