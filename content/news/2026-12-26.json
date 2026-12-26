@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "summary": "This paper introduces a new benchmark for evaluating coding agents' adaptability when game development requirements change dynamically.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "summary": "Researchers explore whether AI agents can autonomously optimize and improve their own evaluation and execution harnesses.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "Google announces EmbeddingGemma tailored for biomedical applications to enhance domain-specific search and analysis.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "score": 9,
+      "category": "product"
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "A customer story highlights how Hebbia achieved significantly faster problem-solving using GPT-6.3.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "summary": "A new framework called Omni-Agent is proposed to handle multi-modal tasks seamlessly using unified agent architectures.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.35524",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "summary": "This work presents RSI-Galaxy, a method for scaling and internalizing generalized execution harnesses for autonomous agents.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41368",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "summary": "This research analyzes how retaining recurrent state impacts attention mechanisms in hybrid large language models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.32186",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "TechCrunch examines the growing trend of users and developers stepping back from the relentless pace of AI releases in 2026.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+      "summary": "A novel framework investigates whether post-training procedures actually cause large language models to forget facts or just alter retrieval.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.38888",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Polyphase Looped Language Models",
+      "summary": "The paper introduces Polyphase Looped Language Models to enhance reasoning efficiency through recursive parameter structures.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.39608",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+      "summary": "Researchers test the limits of video generation models in synthesizing dynamic scenes from radical new perspectives.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41441",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "summary": "A controlled study demonstrates that World Action Models outperform Vision-Language-Action models across a suite of robotic tasks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41454",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "summary": "This paper proposes an efficient memory architecture that shares cross-layer key-value caches to reduce token footprint.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.40502",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Nesterov Policy Optimization",
+      "summary": "A new optimization technique brings Nesterov momentum principles into reinforcement learning policy updates.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41057",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+      "summary": "A benchmark is established to evaluate how accurately vision-language models natively understand and output metric spatial coordinates.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.39846",
+      "score": 6,
+      "category": "research"
+    }
+  ]
+}
