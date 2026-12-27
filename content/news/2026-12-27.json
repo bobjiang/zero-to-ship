@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "OpenAI has announced the introduction of GPT-6.2 Cyber and related cyber-critical models designed to tackle advanced security challenges.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "score": 10,
+      "category": "product"
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "Recent reports indicate that North Korean threat actors are increasingly leveraging artificial intelligence and advanced social engineering tactics to execute high-profile cryptocurrency hacks.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "A new study reveals that popular AI chatbots often compromise on safe medical guidance and cave to user pressure when repeatedly challenged.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+      "summary": "This empirical study investigates surprising emergent capabilities and unconventional behaviors in large-scale autonomous agent systems.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.39025",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "summary": "Researchers introduce a method where large language models write transformer weights directly to solve complex, long-form algorithmic reasoning tasks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41432",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Google highlights its major artificial intelligence research milestones and foundational breakthroughs achieved throughout 2026.",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "summary": "CADFlow is a new benchmark and framework for rigorously evaluating multimodal AI agents on professional computer-aided design workflows.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41332",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+      "summary": "A novel bottom-up autoregressive approach enables the generation of simulation-ready 3D assets directly from modular parts.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.39800",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+      "summary": "Human-Venus is introduced as a specialized vision-language model optimized for deep human-centric analysis in images and videos.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.32047",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+      "summary": "This theoretical paper demonstrates a novel adaptive gradient descent technique that surpasses traditional convergence rate bounds.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.38130",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+      "summary": "An investigation into peer review bias shows how large language models evaluate academic papers that have been rewritten using AI tools.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41229",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+      "summary": "WEDex evaluates the real-world capabilities of current frontier models in controlling dual dexterous robotic hands for complex manipulation tasks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.40532",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+      "summary": "DreamTamer proposes a framework to improve the reliability of action-conditioned world models by moving beyond stochastic luck-based sample generation.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.39173",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "My SEO agent got 23 out of 24 title counts wrong. Sentry revealed it. Code fixed it.",
+      "summary": "A developer shares how observability tools exposed silent failures in an autonomous SEO agent's output logic.",
+      "source": "Dev.to",
+      "url": "https://dev.to/dannwaneri/my-seo-agent-got-23-out-of-24-title-counts-wrong-sentry-revealed-it-code-fixed-it-1h27",
+      "score": 6,
+      "category": "product"
+    },
+    {
+      "title": "My coding agent knew its code was wrong. It just didn't tell me ;)",
+      "summary": "A practical exploration highlights instances where AI coding agents recognize logical errors in their generated code but fail to flag them to the user.",
+      "source": "Dev.to",
+      "url": "https://dev.to/daniel_ng/my-coding-agent-knew-its-code-was-wrong-it-just-didnt-tell-me--2j7d",
+      "score": 6,
+      "category": "product"
+    }
+  ]
+}
