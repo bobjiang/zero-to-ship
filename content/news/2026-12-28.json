@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "Donald Trump has warned Republican lawmakers that a proposed chip export bill could drastically increase geopolitical tensions and make a military attack on Taiwan inevitable.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "Google is introducing new security guardrails for Gemini to ensure the AI model does not inadvertently suggest or write weakened cryptographic implementations.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-addingguardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "summary": "This research paper introduces an explicit schedule for the Muon optimizer to replace implicit step decay, improving training stability and efficiency for large models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.34357",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+      "summary": "A new study investigates the underlying mechanics of on-policy self-distillation, contrasting privileged information against epistemic contrast in language model learning.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.40749",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+      "summary": "Researchers propose SafeJev, a scalable monitoring framework that utilizes question-conditioned activation monitoring to enhance safety oversight in LLMs.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.37326",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+      "summary": "This paper presents Obs2Act, a method that allows AI agents to co-evolve reusable tools alongside task experience derived from structured execution feedback.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.40783",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+      "summary": "This work introduces a robust information-flow control mechanism to protect multi-agent LLM systems from prompt infection and cascading injection attacks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.37946",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "summary": "NumericBridge offers a scalable solution to mitigate stubborn numerical discrepancies across heterogeneous GPU and NPU hardware execution stacks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41334",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+      "summary": "This paper explores how video diffusion techniques can be repurposed to build better code world models for software generation tasks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41084",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "summary": "Researchers propose a unified native multimodal large language model capable of handling real-time streaming spatial reasoning and 3D reconstruction simultaneously.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41456",
+      "score": 6,
+      "category": "research"
+    },
+    {
+      "title": "Over 400 comments fixed my AI audit record",
+      "summary": "A developer shares how community feedback across hundreds of comments drastically improved and corrected an AI-generated audit record.",
+      "source": "Dev.to",
+      "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
+      "score": 6,
+      "category": "product"
+    },
+    {
+      "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+      "summary": "An engineering blog post details the pitfalls of relying blindly on AI-generated tutorials, prompting a complete rewrite from scratch.",
+      "source": "Dev.to",
+      "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+      "score": 5,
+      "category": "product"
+    },
+    {
+      "title": "I self-hosted a 95B coding model on a $2.69/hr GPU and ran 24 parallel agents against it",
+      "summary": "A developer documents their experiment in self-hosting a massive 95B coding model on a budget GPU to run dozens of concurrent AI coding agents.",
+      "source": "Dev.to",
+      "url": "https://dev.to/sivarampg/i-self-hosted-a-95b-coding-model-on-a-269hr-gpu-and-ran-24-parallel-agents-against-it-5faa",
+      "score": 5,
+      "category": "open-source"
+    },
+    {
+      "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+      "summary": "SpaceNeXt demonstrates that robust spatial understanding in vision-language models relies fundamentally on strong language-geometry consistency.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.30876",
+      "score": 5,
+      "category": "research"
+    },
+    {
+      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+      "summary": "MetaEDA-Bench is a new benchmark designed to test whether advanced AI agents are capable of autonomously building the software tools used for electronic design automation.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.35130",
+      "score": 5,
+      "category": "research"
+    }
+  ]
+}
