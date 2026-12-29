@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "summary": "This research introduces a novel benchmark and interactive agent harness designed to evaluate and improve how AI agents handle shifting user intents dynamically.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.37610",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "summary": "SteerGen presents a data-temporal policy framework to actively steer LLM agents past errors rather than just flagging them.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.39241",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "summary": "Basil 1B demonstrates a resource-efficient training method for developing reasoning-focused diffusion language models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.37545",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+      "summary": "This paper presents a differentiable latent bridging technique to achieve drift-free multimodality and full-duplex speech capabilities.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.27098",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+      "summary": "MinervaE details the training pipeline for a new open-source multilingual Mixture-of-Experts model using a dual-pivot approach.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.27322",
+      "score": 8,
+      "category": "open-source"
+    },
+    {
+      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "summary": "Chronicle provides a comprehensive pipeline for building and evaluating real-time dual-brain voice interactive agents.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41890",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Motion World Models for Robot Control",
+      "summary": "Motion World Models demonstrates improved robotic control strategies by leveraging predictive internal simulations of physical movement.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41448",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "Industry analysis highlights how increased AI code generation may lead to an influx of software security vulnerabilities in the coming year.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "TechCrunch explores novel concepts involving search tools and word games to establish safety speed limits for AI research.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "An expert breakdown provides strategic insights for AI startup founders navigating sudden product announcements from industry giants.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "summary": "TerraWeld offers a framework for generating persistent 3D worlds using imperfectly generated visual inputs.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.42213",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+      "summary": "Researchers propose a test-time contrastive flow method to significantly enhance the performance of generalist AI policies.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.27445",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+      "summary": "This study analyzes coordination mechanisms and governance structures required for effective multi-user collaborative agent teams.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.42483",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "summary": "BenchSage introduces an automated approach to construct executable agent evaluation benchmarks directly from natural language specifications.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.40707",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "GraphHopper: an open source routing engine for OpenStreetMap",
+      "summary": "An overview of GraphHopper's open-source routing engine capabilities for spatial data and mapping applications.",
+      "source": "Dev.to",
+      "url": "https://dev.to/alexr/graphhopper-an-open-source-routing-engine-for-openstreetmap-4o2c",
+      "score": 6,
+      "category": "open-source"
+    }
+  ]
+}
