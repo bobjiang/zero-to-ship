@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "summary": "This research introduces LLaDA3.0-Live, enabling real-time full duplex listening, speaking, and delegating capabilities for conversational models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.44721",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "When Agents Can Rewrite Model Weights",
+      "summary": "A novel study exploring the implications and security risks when autonomous agents are given the ability to rewrite their own model weights.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.44245",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "OpenAI's researchers couldn't say what their own AI agents decided",
+      "summary": "Reports highlight growing interpretability challenges as OpenAI researchers struggle to explain the decision-making processes of advanced AI agents.",
+      "source": "Dev.to",
+      "url": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "summary": "GWM-Elysium-v1 proposes agent-driven world models designed for real-time omni-streaming interactions.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.45408",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "Leaked details reveal a gap between Meta's public-facing optimistic AI narrative and internal assessments by its chief AI officer.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "summary": "Researchers propose a shared predictive brain model to improve cooperative multi-robot manipulation tasks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.45387",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "summary": "This paper presents a framework for training real-time computer-use agents leveraging asymmetric self-play techniques.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41976",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "summary": "PixelWorld introduces physically consistent video generation using direct pixel programming paradigms.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.47147",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+      "summary": "Gamma-Zero presents a hierarchical coarse-to-fine world-action model tailored for humanoid loco-manipulation.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.44265",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+      "summary": "LossSlice improves transformer efficiency by decoupling context access from token updates in shared key-value caches.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.46746",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+      "summary": "SWE-Xplorer demonstrates how iterative tree search can scale the software engineering capabilities of coding agents.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.44936",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary": "XPeng's CEO predicts that humanoid robotics could eventually outpace automotive operations in overall profitability.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "summary": "YiMu introduces a real-time avatar direction framework utilizing versatile user controls.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.45409",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React",
+      "summary": "A developer guide advocating for declarative generative user interfaces instead of direct LLM HTML generation.",
+      "source": "Dev.to",
+      "url": "https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l",
+      "score": 7,
+      "category": "product"
+    },
+    {
+      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+      "summary": "ReDAPT introduces a recurrent depth adaptation method to optimize inference in large reasoning models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.44397",
+      "score": 7,
+      "category": "research"
+    }
+  ]
+}
