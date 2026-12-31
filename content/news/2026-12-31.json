@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "summary": "Researchers introduce HyperCLOVA X OMNI to orchestrate reliable and helpful AI agents for complex real-world services.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.43893",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "Anthropic's hidden tracking tool in Claude",
+      "summary": "Reports highlight user backlash following the discovery of a hidden tracking mechanism within Anthropic's Claude.",
+      "source": "Lobste.rs",
+      "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "OpenAI announces an upgraded ChatGPT tailored for financial services powered by the new GPT-6.3 Astra model.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "score": 9,
+      "category": "product"
+    },
+    {
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "summary": "PreciseGen advances unified multimodal models by enabling highly accurate image generation and editing capabilities.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.47191",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+      "summary": "DesignX combines coding and generation techniques to enhance recommendation-based visual design workflows.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.43775",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "An industry overview examines Nvidia's massive strategic startup investments in AI labs and robotics since 2023.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI publishes an update regarding its evolving methodology and framework for constructing AI safety cases.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "Learning the dynamics of clinical trajectories during hospitalization",
+      "summary": "A new research paper proposes models to accurately learn and forecast clinical trajectory dynamics during hospital stays.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.47620",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+      "summary": "Researchers scale robot video-action training datasets utilizing quality-aware generative re-rendering techniques.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.43752",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+      "summary": "MemGist proposes an autonomous hybrid memory architecture to improve long-context persistence in large language models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.45943",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+      "summary": "Cast presents a locality-aware co-location strategy to significantly optimize multi-agent LLM serving efficiency.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.46239",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
+      "summary": "Developer community welcomes the official release of version 1.0.0 for the automated changelog-bot.",
+      "source": "Dev.to",
+      "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
+      "score": 7,
+      "category": "open-source"
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "A practical guide is published detailing how users can disable intrusive AI pop-up prompts in Google Docs.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "score": 7,
+      "category": "product"
+    },
+    {
+      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+      "summary": "VisualFD-27k introduces a massive 27k-hour dataset and framework for streaming causal vision-speech full-duplex dialogue.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.46430",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "summary": "Reelvolve introduces recursively self-evolving agents capable of improving code-video generation tasks iteratively.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.45391",
+      "score": 7,
+      "category": "research"
+    }
+  ]
+}
