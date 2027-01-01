@@ -1,0 +1,125 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "summary": "This research introduces WoRV-0, enabling native robot control with integrated memory and reasoning derived from simulated demonstrations.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.47164",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "Recent advancements in AI models are discovering novel mathematical proofs and patterns that puzzle human experts.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "score": 9,
+      "category": "industry"
+    },
+    {
+      "title": "Animating worlds",
+      "summary": "OpenAI showcases new generative capabilities focused on animating complex virtual worlds from basic prompts.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/animating-worlds",
+      "score": 9,
+      "category": "product"
+    },
+    {
+      "title": "Omni Agents' Last Exam",
+      "summary": "A new benchmark evaluates the limits of omni agents on complex, multi-domain problem-solving tasks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.48994",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "summary": "SkyCUA presents a framework aimed at developing real-time computer-use agents capable of fluid UI interaction.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.48821",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI details surprising emergent agent behaviors observed during recent safety and capability evaluations.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "summary": "DreamOne demonstrates how video-only generative pretraining can drive self-improvement in world-action models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+      "summary": "VisionCoder enhances physical reasoning in AI by translating visual observations directly into executable simulation code.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.48731",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
+      "summary": "An industry retrospective catalogs the prominent AI projects and startups that failed to survive the market shifts of the past year.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "score": 7,
+      "category": "industry"
+    },
+    {
+      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "summary": "Youtu-VL-GUI offers a lightweight, vision-language-driven agent architecture optimized for interacting directly with graphical user interfaces.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.48633",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "R-DiT: Recursive Diffusion Transformers",
+      "summary": "This paper introduces Recursive Diffusion Transformers to improve generative fidelity and efficiency across visual tasks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.48479",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+      "summary": "A new empirical study investigates the impact of algorithmic looping mechanisms on reducing token overhead in reasoning models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.45939",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+      "summary": "WorldBind proposes surfel-anchored memory structures to maintain long-term consistency in persistent generative world models.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.47186",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+      "summary": "WeaveWAM combines heterogeneous human and robotic datasets to build robust causal models for interactive agent environments.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.48085",
+      "score": 7,
+      "category": "open-source"
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI expands its global footprint by establishing a new office and research hub in Canada.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "score": 6,
+      "category": "industry"
+    }
+  ]
+}
