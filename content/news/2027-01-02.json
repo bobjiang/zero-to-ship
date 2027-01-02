@@ -1,0 +1,125 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI announces Voyager, expanding its ecosystem of advanced model capabilities and agentic applications.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/voyager",
+      "score": 9,
+      "category": "product"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "OpenAI highlights how the specialized model GPT-Ada is assisting physicists in solving long-standing complex equations.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "score": 9,
+      "category": "research"
+    },
+    {
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "summary": "This research introduces context-adaptive LM-head caching with cross-turn reuse to significantly improve inference efficiency in small language models.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "summary": "A novel agent-native compliance database is proposed to manage verifiable records, data erasure, and oversight under major regulatory frameworks like the EU AI Act and GDPR.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "summary": "MetaEnv presents a framework for training models to construct agent-native simulation environments effectively.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.39189",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Agents Don’t Hallucinate",
+      "summary": "A deep dive arguing that agent failures stem from system misconfigurations rather than traditional LLM hallucinations.",
+      "source": "Lobste.rs",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "score": 8,
+      "category": "industry"
+    },
+    {
+      "title": "The next generation of game development",
+      "summary": "OpenAI showcases new generative AI capabilities aimed at transforming modern video game development pipelines.",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "score": 8,
+      "category": "product"
+    },
+    {
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "summary": "This benchmark evaluates the capability of coding agents to rebuild complex live web applications purely through black-box environment interactions.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.44359",
+      "score": 8,
+      "category": "research"
+    },
+    {
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "summary": "This paper investigates how language models recognize prior exposure within the constraints of bounded memory architectures.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "summary": "ABForge enhances large language models' experimental reasoning capabilities by bridging verification targets and controlled ablation designs.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.49973",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "summary": "This work upgrades open-weight vision-language models to support editable 3D scene reconstruction tasks.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.48539",
+      "score": 7,
+      "category": "open-source"
+    },
+    {
+      "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
+      "summary": "A developer-focused look at how AI code generation tools break existing codebase navigation maps and visual diffs.",
+      "source": "Dev.to",
+      "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+      "score": 7,
+      "category": "product"
+    },
+    {
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "summary": "A new robotics learning paradigm utilizes proactive and reactive human takeovers on replayed failure states to improve robot policy robustness.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.51119",
+      "score": 7,
+      "category": "research"
+    },
+    {
+      "title": "Doing more with less in the age of AI",
+      "summary": "An insightful discussion on optimizing workflows and resources amidst the widespread adoption of AI tools.",
+      "source": "Lobste.rs",
+      "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+      "score": 6,
+      "category": "industry"
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Exploring the next evolution of user-controlled algorithms as a response to automated social media recommendation feeds.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "score": 6,
+      "category": "industry"
+    }
+  ]
+}
